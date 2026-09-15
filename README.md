@@ -5,7 +5,7 @@ A third-person shooter built in **Unreal Engine 4.27** with C++ and Blueprint su
 Built following the [Unreal Engine – The Ultimate Shooter Course](https://www.udemy.com/course/unreal-engine-the-ultimate-shooter-course/) as a structural foundation, with my own C++ implementation throughout.
 
 📺 [Gameplay Demo on YouTube](https://www.youtube.com/watch?v=wdBb6u_ZJ1A)  
-📝 [Full technical breakdown on my blog](https://nbertoa.wordpress.com/2023/01/23/unreal-4-c-third-person-shooter/)
+📝 [Full technical breakdown on my blog](https://nbertoa.com/2023/01/23/unreal-4-c-third-person-shooter/)
 
 ---
 
@@ -52,7 +52,7 @@ All weapon stats (mesh, sounds, crosshair textures, damage, fire rate, magazine 
 ```
 EWeaponType  →  DT_Weapon row  →  AWeapon properties at runtime
 SubmachineGun      ─────────────►  mesh, damage, crosshairs, fire rate …
-AssaultRifle       ─────────────►  …
+AssaultRifle      ─────────────►  …
 Pistol             ─────────────►  slide displacement curve, bone-hide …
 ```
 
@@ -160,6 +160,6 @@ UE4Shooter/
 
 ## About
 
-**Nicolás Bertoa** — Unreal Engine developer with 14+ years of professional experience, focused on C++ and gameplay systems.
+**Nicolás Bertoa** — Senior R&D Prototyping Engineer with 15+ years of professional experience, including R&D work for DreamWorks Animation and Sony Interactive Entertainment. Focused on Unreal Engine, C++, real-time systems, and technical prototyping.
 
-🌐 [Portfolio](https://nbertoa.wordpress.com) | 🎬 [Demo Reels](https://nbertoa.wordpress.com/demo-reels/)
+🌐 [Portfolio](https://nbertoa.com/) | 🎬 [Demo Reels](https://nbertoa.com/demo-reels/)
